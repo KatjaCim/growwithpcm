@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grow with PCM®</title>
+<meta name="description" content="Process Communication Model® za podjetja in posameznike. Katja Cimermančič.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--green:#01bd71;--sand:#e5d5cd;--ink:#0a0a0a;--line:#0a0a0a26;--g:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.65 Montserrat,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;letter-spacing:-.04em;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,6.2vw,88px)}p{margin:0;max-width:56ch;text-wrap:pretty}a{color:inherit;text-underline-offset:5px}
+.in{max-width:1320px;margin:auto}.pad{padding:clamp(88px,12vw,184px) var(--g)}
+.btn{display:inline-flex;align-items:center;gap:14px;min-height:56px;padding:12px 28px;border-radius:99px;background:var(--green);color:var(--ink);font-weight:600;font-size:16px;text-decoration:none;transition:background .25s,color .25s}
+.btn:hover{background:var(--ink);color:#fff}.ar{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .25s}.btn:hover .ar{transform:translate(3px,-3px)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+html[lang=sl] [data-en],html[lang=en] [data-sl]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:#ffffffeb;backdrop-filter:blur(14px);position:sticky;top:0;z-index:5;padding:0 var(--g)}
+header .in{display:flex;align-items:center;gap:32px;min-height:72px}
+.logo{font-weight:600;font-size:19px;letter-spacing:-.03em;text-decoration:none;margin-right:auto;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.logo sup{font-size:.55em;line-height:0;vertical-align:.55em;letter-spacing:0}nav{display:flex;gap:30px}nav a{text-decoration:none;padding:12px 0;font-size:15px;font-weight:500}nav a:hover{text-decoration:underline}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px}
+.lang button{font:600 13px Montserrat,Arial,sans-serif;background:none;border:0;color:var(--ink);width:44px;height:38px;border-radius:99px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+@media(max-width:860px){nav{display:none}}
+</style>
+<header><div class="in">
+<a class="logo" href="#vrh"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 1a13 13 0 1 1-6 24.6L1 29l3-8A13 13 0 0 1 15 1z" fill="#01bd71"/></svg><span>Grow with PCM<sup>®</sup></span></a>
+<nav><a href="#pcm"><span data-sl>Metoda</span><span data-en>The model</span></a><a href="#podjetja"><span data-sl>Podjetja</span><span data-en>Companies</span></a><a href="#programi"><span data-sl>Programi</span><span data-en>Programmes</span></a><a href="#katja"><span data-sl>O meni</span><span data-en>About me</span></a></nav>
+<div class="lang" role="group" aria-label="Jezik / Language"><button id="b-sl" aria-pressed="true" aria-label="Slovenščina">SL</button><button id="b-en" aria-pressed="false" aria-label="English">EN</button></div>
+</div></header>
+
+<main>
+<style>
+#vrh{padding:clamp(28px,4vw,64px) var(--g) clamp(64px,8vw,120px)}
+#vrh .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(40px,5vw,88px);align-items:center}
+h1{font-size:clamp(42px,5.6vw,80px)}
+#vrh .lead{margin:28px 0 36px;font-size:18px}
+.plain{display:block;width:fit-content;max-width:100%;border:1px solid var(--line);border-radius:22px 22px 22px 0;padding:14px 22px;margin-bottom:16px}
+.plain small,.m small{display:block;font-size:14px}
+.bub{position:relative;background:var(--green);border-radius:36px 36px 0 36px;padding:clamp(28px,3.6vw,52px);display:grid}
+.bub::after{content:"";position:absolute;right:0;top:calc(100% - 1px);border-top:32px solid var(--green);border-left:42px solid transparent}
+.m{grid-area:1/1;visibility:hidden;opacity:0;transform:translateY(14px);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.m.on{visibility:visible;opacity:1;transform:none;transition:opacity .45s,transform .45s}
+.m q{quotes:none;font-weight:500;font-size:clamp(21px,2.2vw,30px);line-height:1.35;letter-spacing:-.02em}
+.m small{font-size:15px;font-weight:500}.m small b{font-weight:600}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:52px}
+.pick button{font:500 15px Montserrat,Arial,sans-serif;color:var(--ink);background:none;border:1px solid var(--line);border-radius:99px;min-height:48px;padding:6px;cursor:pointer;transition:background .25s}
+.pick button:hover{border-color:var(--ink)}
+.pick button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.note{font-size:14px;margin-top:16px}
+@media(max-width:860px){#vrh .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.pick button{font-size:14px;padding:4px}}
+</style>
+<section id="vrh"><div class="in">
+<div>
+<h1><span data-sl>Isto sporočilo lahko slišimo na šest načinov.</span><span data-en>Say it once. It’s heard six ways.</span></h1>
+<p class="lead"><span data-sl>Process Communication Model® (PCM®) pokaže, kaj posameznik potrebuje, da sliši, razume in sodeluje. Podjetjem in posameznikom pomagam to znanje prenesti v sestanke, povratne informacije in pogovore, ki jih najraje odlašamo.</span><span data-en>The Process Communication Model® (PCM®) reveals what each person needs before they can really listen, understand and work with you. I help companies and individuals put it to use in meetings, in feedback and in the conversations everyone keeps putting off.</span></p>
+<a class="btn" href="#kontakt"><span data-sl>Dogovoriva se za pogovor</span><span data-en>Book a conversation</span><svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8"/></svg></a>
+</div>
+<div>
+<div class="plain"><small><span data-sl>Kar želite povedati</span><span data-en>What you mean</span></small><span data-sl>Do petka potrebujem poročilo.</span><span data-en>I need that report by Friday.</span></div>
+<div class="bub" aria-live="polite">
+<div class="m on"><q><span data-sl>Poročilo potrebujem v petek do 12. ure. Manjkata še novembrski podatki in primerjava z lani. Kdaj ju lahko dodaš?</span><span data-en>I need the report by noon on Friday. We’re still missing the November figures and the year-on-year comparison. When can you have those in?</span></q><small><span data-sl><b>Thinker</b> najprej sliši podatke, čas in logično zaporedje.</span><span data-en><b>Thinkers</b> tune in to facts, timeframes and clear logic.</span></small></div>
+<div class="m"><q><span data-sl>Na podlagi tega poročila se bomo odločali o prihodnjem letu. Zaupam tvoji presoji. Kaj mora po tvojem mnenju do petka nujno biti v njem?</span><span data-en>Next year’s decision rests on this report, and I trust your judgement. What do you believe absolutely has to be in it by Friday?</span></q><small><span data-sl><b>Persister</b> najprej sliši namen, vrednote in povabilo k mnenju.</span><span data-en><b>Persisters</b> tune in to purpose, values and being asked what they believe.</span></small></div>
+<div class="m"><q><span data-sl>Vesela sem, da to pripravljava skupaj. Poročilo morava zaključiti do petka. Kako ti gre in kje ti lahko pomagam?</span><span data-en>I’m so glad we’re working on this together. We need to wrap the report up by Friday. How are you doing, and what would help?</span></q><small><span data-sl><b>Harmonizer</b> najprej sliši toplino in pristno zanimanje zanj.</span><span data-en><b>Harmonizers</b> tune in to warmth and genuine care for them as a person.</span></small></div>
+<div class="m"><q><span data-sl>Petek in poročilo, sanjski par! Kako ga narediva, da ga bo kdo prebral še pred kavo?</span><span data-en>Friday and a report. Living the dream! How do we make this one people actually read before their coffee?</span></q><small><span data-sl><b>Rebel</b> najprej sliši energijo, humor in prostor za svojo idejo.</span><span data-en><b>Rebels</b> tune in to energy, humour and room to play with ideas.</span></small></div>
+<div class="m"><q><span data-sl>Vzemi si jutri mirno dopoldne in si predstavljaj, kakšno naj bo poročilo. V petek do 12. ure mi ga pošlji.</span><span data-en>Take tomorrow morning for yourself and picture how the report should look. Send it to me by noon on Friday.</span></q><small><span data-sl><b>Imaginer</b> najprej sliši jasno usmeritev in čas za razmislek.</span><span data-en><b>Imaginers</b> tune in to clear direction and quiet time to think.</span></small></div>
+<div class="m"><q><span data-sl>Poročilo v petek do 12. ure. Zberi številke, dodaj svoj predlog in mi ga pošlji. V ponedeljek greva z njim k direktorju.</span><span data-en>Report on my desk by noon Friday. Pull the numbers, add your recommendation, send it over. Monday, we take it to the director.</span></q><small><span data-sl><b>Promoter</b> najprej sliši cilj, naslednji korak in rezultat.</span><span data-en><b>Promoters</b> tune in to the goal, the next move and the payoff.</span></small></div>
+</div>
+<div class="pick" id="pick"><button aria-pressed="true">Thinker</button><button aria-pressed="false">Persister</button><button aria-pressed="false">Harmonizer</button><button aria-pressed="false">Rebel</button><button aria-pressed="false">Imaginer</button><button aria-pressed="false">Promoter</button></div>
+<p class="note"><span data-sl>Izberite tip in preberite isto prošnjo drugače. Prikaz je poenostavljen: v vsakem človeku je vseh šest tipov.</span><span data-en>Pick a type and see the same request change. It’s a simplified view: all six types live in every one of us.</span></p>
+</div>
+</div></section>
+
+<style>
+#pcm .big{font-size:clamp(32px,5.4vw,78px);font-weight:500;line-height:1.14;letter-spacing:-.04em;max-width:none}
+#pcm .big i{font-style:normal;color:#8a8a8a;transition:color .4s}#pcm .big i.lit{color:var(--ink)}
+</style>
+<section id="pcm" class="pad"><div class="in">
+<h2 class="big" id="big"><span data-sl>PCM® razloži, zakaj ista poved enega pritegne in drugega odbije, ter vas nauči izbrati tisto, ki jo bo sogovornik slišal.</span><span data-en>PCM® explains why the same sentence wins one person over and loses another, and shows you how to find the words that will land.</span></h2>
+</div></section>
+
+<style>
+#pot{background:var(--green);padding:0 var(--g)}
+#pot .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw}
+.sts{padding:11vh 0}.st{min-height:64vh;display:flex;flex-direction:column;justify-content:center}
+.st h2{font-size:clamp(38px,5.4vw,78px)}.st p{margin-top:26px;font-size:clamp(17px,1.5vw,21px);max-width:36ch;font-weight:500}
+.see{position:sticky;top:72px;height:calc(100vh - 72px);display:flex;align-items:center}
+.see svg{width:100%;max-height:82vh;overflow:visible;fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.see g{transition:transform .9s cubic-bezier(.6,0,.2,1),opacity .6s}
+.A .sh{fill:var(--ink)}.A g{stroke:#fff}.B .sh{fill:#fff}.B g{stroke:var(--ink)}
+.see .w,.see .z{opacity:0}
+.A{transform:translate(300px,300px) scale(1.35)}.B{transform:translate(560px,250px) scale(.6);opacity:0}
+[data-s="1"] .A{transform:translate(170px,370px)}[data-s="1"] .B,[data-s="2"] .B{transform:translate(430px,215px);opacity:1}[data-s="1"] .B .w{opacity:1}
+[data-s="2"] .A{transform:translate(150px,400px) scale(.85)}[data-s="2"] .B{transform:translate(430px,215px) scale(1.12) rotate(5deg)}[data-s="2"] .B .z{opacity:1}
+[data-s="3"] .A{transform:translate(196px,350px)}[data-s="3"] .B{transform:translate(404px,250px);opacity:1}[data-s="3"] .w{opacity:1}[data-s="3"] .A .l{opacity:0}
+@media(max-width:860px){#pot .in{display:block}.see{height:40vh;top:72px;background:var(--green);z-index:1;padding:12px 0}.see svg{height:100%}.sts{padding:0}.st{min-height:48vh;justify-content:flex-start;padding-top:28px}}
+</style>
+<section id="pot"><div class="in">
+<div class="see" style="order:2"><svg id="viz" data-s="0" viewBox="0 0 600 600" aria-hidden="true">
+<g class="B"><path class="sh" d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z" transform="scale(-1 1)"/><g class="w"><path d="M-78 -48 q19.5 -26 39 0 t39 0 t39 0 t39 0"/><path d="M-78 0 q19.5 -26 39 0 t39 0 t39 0 t39 0"/><path d="M-78 48 q19.5 -26 39 0 t39 0 t39 0 t39 0"/></g><g class="z"><path d="M-78 -48 l19.5 -24 19.5 48 19.5 -48 19.5 48 19.5 -48 19.5 48 19.5 -48 19.5 24"/><path d="M-78 0 l19.5 -24 19.5 48 19.5 -48 19.5 48 19.5 -48 19.5 48 19.5 -48 19.5 24"/><path d="M-78 48 l19.5 -24 19.5 48 19.5 -48 19.5 48 19.5 -48 19.5 48 19.5 -48 19.5 24"/></g></g>
+<g class="A"><path class="sh" d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z"/><g class="l"><path d="M-78 -48 h156"/><path d="M-78 0 h156"/><path d="M-78 48 h156"/></g><g class="w"><path d="M-78 -48 q19.5 -26 39 0 t39 0 t39 0 t39 0"/><path d="M-78 0 q19.5 -26 39 0 t39 0 t39 0 t39 0"/><path d="M-78 48 q19.5 -26 39 0 t39 0 t39 0 t39 0"/></g></g>
+</svg></div>
+<div class="sts">
+<div class="st"><h2><span data-sl>Spoznate sebe</span><span data-en>Know yourself</span></h2><p><span data-sl>Osebnostni profil pokaže, kaj vam daje energijo, kako najraje komunicirate in kaj vas vrže iz tira.</span><span data-en>Your profile shows what energises you, how you naturally communicate and what knocks you off balance.</span></p></div>
+<div class="st"><h2><span data-sl>Prisluhnete drugemu</span><span data-en>Read the other person</span></h2><p><span data-sl>Po besedah, tonu in drži prepoznate, kaj sogovornik potrebuje, da se ob vas počuti slišanega.</span><span data-en>Words, tone and posture tell you what the other person needs from you in order to feel heard.</span></p></div>
+<div class="st"><h2><span data-sl>Opazite napetost</span><span data-en>Spot the tension early</span></h2><p><span data-sl>Predstavljajte si, da za ostrim odgovorom zaslišite stisko. Stres ima pri vsakem svoj vzorec in tega se da naučiti prepoznati.</span><span data-en>Imagine hearing the distress behind a sharp reply. Under stress, we each fall into a pattern, and patterns can be learned.</span></p></div>
+<div class="st"><h2><span data-sl>Prilagodite pristop</span><span data-en>Shift your approach</span></h2><p><span data-sl>Vsebina ostane vaša, pot do človeka je nova. Preizkusite jo takoj, na svojih primerih. Prvi poskusi so včasih prav zabavni.</span><span data-en>Your message stays yours; the way in is new. Try it straight away on your own conversations. First attempts can be rather entertaining.</span></p></div>
+</div>
+</div></section>
+
+<style>
+#podjetja{background:var(--ink);color:#fff}
+.wide{position:relative;min-height:min(92vh,860px);display:flex;flex-direction:column;justify-content:flex-end;padding:120px var(--g) clamp(40px,5vw,72px);overflow:hidden}
+.wide>svg{position:absolute;right:-6%;top:-14%;height:120%;fill:none;stroke:#ffffff2e;stroke-width:1}
+.wide .in{position:relative;width:100%}.wide p{margin-top:32px;font-size:clamp(17px,1.5vw,21px);max-width:52ch}
+.ph{position:absolute;left:var(--g);top:32px;font-size:14px}
+</style>
+<section id="podjetja">
+<div class="wide"><svg viewBox="-160 -160 330 330" aria-hidden="true"><path d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z"/><path d="M0-110a110 110 0 1 1-51 207L-110 117l20-54A110 110 0 0 1 0-110z"/><path d="M0-70a70 70 0 1 1-33 132L-70 75l13-35A70 70 0 0 1 0-70z"/></svg>
+<span class="ph"><span data-sl>Osnutek: tu bo Katjina ležeča fotografija</span><span data-en>Draft: Katja’s landscape photo goes here</span></span>
+<div class="in"><h2><span data-sl>Kakovost sodelovanja se pozna pri rezultatih</span><span data-en>How people work together shows in the results</span></h2>
+<p><span data-sl>Nejasen dogovor podaljša projekt, neizrečena napetost oslabi ekipo, neprimeren ton ogrozi odnos s ključno stranko. PCM® vodjem in ekipam da zanesljiv okvir, s katerim to prepoznajo pravočasno in se odzovejo premišljeno, s spoštovanjem do ljudi in do ciljev.</span><span data-en>An unclear agreement delays the project. Unspoken tension weakens the team. The wrong tone puts a key client at risk. PCM® gives leaders and teams a reliable framework for recognising this in time and responding with intent, and with respect for both people and goals.</span></p></div></div>
+</section>
+
+<style>
+#programi{padding-bottom:0}#programi h2{margin-bottom:clamp(40px,5vw,72px)}
+.prog{border-radius:clamp(28px,3.4vw,52px);padding:clamp(32px,5vw,80px) clamp(22px,5vw,80px);margin-top:clamp(16px,2vw,28px)}
+.k{background:var(--ink);color:#fff}.g{background:var(--green)}.s{background:var(--sand)}
+.top{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:5vw;align-items:center}
+.tag{display:inline-block;border:1px solid currentColor;border-radius:99px;padding:7px 18px;font-size:15px;font-weight:500;margin-bottom:28px}
+.prog h3{font-size:clamp(42px,6.6vw,96px);line-height:1}.top p{margin-top:28px;font-size:clamp(17px,1.5vw,21px);font-weight:500}
+.ic{width:100%;max-width:300px;justify-self:end}
+.prog ol{list-style:none;margin:clamp(40px,4.5vw,64px) 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(20px,2.6vw,40px);font-size:16px}
+.prog li b{display:block;font-weight:600;font-size:20px;letter-spacing:-.02em;line-height:1.25;margin-bottom:10px}
+.prog i{display:flex;align-items:flex-end;height:72px;margin-bottom:22px}.prog i::before{content:"";width:var(--d);height:var(--d);border-radius:50% 50% 50% 0;background:var(--ink)}.k i::before{background:var(--green)}
+.prog li:nth-child(1){--d:20px}.prog li:nth-child(2){--d:34px}.prog li:nth-child(3){--d:52px}.prog li:nth-child(4){--d:72px}
+.prog .btn{background:var(--ink);color:#fff}.prog .btn:hover{background:#fff;color:var(--ink)}.k .btn{background:var(--green);color:var(--ink)}.k :focus-visible{outline-color:#fff}
+@media(max-width:960px){.prog ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}.ic{max-width:130px;grid-row:1;justify-self:start}}
+@media(max-width:560px){.prog ol{grid-template-columns:minmax(0,1fr)}.prog i{height:auto;margin-bottom:14px}}
+</style>
+<section id="programi" class="pad"><div class="in"><h2><span data-sl>Trije programi za globlje razumevanje ljudi</span><span data-en>Three programmes for understanding people in depth</span></h2>
+<article class="prog k"><div class="top"><div><span class="tag"><span data-sl>Za vodje</span><span data-en>For leaders</span></span><h3>Grow as a Leader</h3>
+<p><span data-sl>Individualni program za vodje, od katerih je odvisno, kako ljudje razumejo, sprejmejo in uresničijo odločitve. Poglobite vpogled v svoj način vodenja in razvijete komunikacijo, ki ljudi pridobi za skupni cilj.</span><span data-en>A one-to-one programme for leaders whose words determine how decisions are understood, accepted and carried out. Gain a deeper insight into the way you lead and develop communication that brings people with you.</span></p></div><svg class="ic" viewBox="-160 -160 330 330" aria-hidden="true"><g transform=""><path d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z" fill="#01bd71"/><g fill="none" stroke="#0a0a0a" stroke-width="9" stroke-linecap="round"><path d="M-78 -48h156"/><path d="M-78 0h156"/><path d="M-78 48h156"/></g></g></svg></div>
+<ol><li><i></i><b><span data-sl>Poglobljen vpogled</span><span data-en>In-depth insight</span></b><span data-sl>Strokovna interpretacija osebnostnega profila PCM® pokaže vaše močne strani, motivacijo in odzive pod pritiskom.</span><span data-en>An expert interpretation of your PCM® profile shows your strengths, what motivates you and how you respond under pressure.</span></li><li><i></i><b><span data-sl>Individualna srečanja</span><span data-en>One-to-one sessions</span></b><span data-sl>Model PCM® osvojite do potankosti in ga prenesete v svoje vodenje, od ključnih sporočil do zahtevnih pogovorov.</span><span data-en>You master the PCM® model and bring it into your leadership, from key messages to demanding conversations.</span></li><li><i></i><b><span data-sl>Strokovna podpora</span><span data-en>Expert support</span></b><span data-sl>Po potrebi ostanem ob vas tudi pri pomembnih odločitvah, spremembah in občutljivih pogovorih.</span><span data-en>When you need it, I stay by your side through major decisions, change and sensitive conversations.</span></li></ol>
+<a class="btn" href="#kontakt"><span data-sl>Dogovoriva se za pogovor</span><span data-en>Book a conversation</span><svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8"/></svg></a></article>
+<article class="prog g"><div class="top"><div><span class="tag"><span data-sl>Za ekipe</span><span data-en>For teams</span></span><h3>Grow as a Team</h3>
+<p><span data-sl>Celovit razvojni program za ekipe, katerih uspeh temelji na zaupanju, jasnih dogovorih in dobrem usklajevanju. Različnost, ki je prej koga spravljala ob živce, postane prednost, ki jo ekipa zna uporabiti. Vsebino in obseg oblikujemo po ciljih podjetja.</span><span data-en>A complete development programme for teams whose success rests on trust, clear agreements and close coordination. The differences that used to get on people’s nerves become a strength the team knows how to use. Content and scope are shaped around your business goals.</span></p></div><svg class="ic" viewBox="-160 -160 330 330" aria-hidden="true"><g transform="translate(62 -58) scale(.66)"><path d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z" fill="#fff" transform="scale(-1 1)"/><g fill="none" stroke="#0a0a0a" stroke-width="9" stroke-linecap="round"><path d="M-78 -48q19.5-26 39 0t39 0t39 0t39 0"/><path d="M-78 0q19.5-26 39 0t39 0t39 0t39 0"/><path d="M-78 48q19.5-26 39 0t39 0t39 0t39 0"/></g></g><g transform="translate(-52 56) scale(.66)"><path d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z" fill="#0a0a0a"/><g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"><path d="M-78 -48q19.5-26 39 0t39 0t39 0t39 0"/><path d="M-78 0q19.5-26 39 0t39 0t39 0t39 0"/><path d="M-78 48q19.5-26 39 0t39 0t39 0t39 0"/></g></g></svg></div>
+<ol><li><i></i><b><span data-sl>Strateška izhodišča</span><span data-en>Strategic groundwork</span></b><span data-sl>Z vodstvom opredelimo ključne izzive, cilje programa in kako boste prepoznali napredek.</span><span data-en>With leadership, we define the key challenges, the programme goals and how you’ll recognise progress.</span></li><li><i></i><b><span data-sl>Osebnostni profili</span><span data-en>Individual profiles</span></b><span data-sl>Vsak član prejme svoj profil PCM® in čas, da v miru razmisli, kaj mu pove o prednostih, potrebah in odzivih pod stresom.</span><span data-en>Each member receives their own PCM® profile, and quiet time to reflect on what it says about their strengths, needs and responses to stress.</span></li><li><i></i><b><span data-sl>Sklop delavnic</span><span data-en>Workshop series</span></b><span data-sl>Na več srečanjih ekipa poglobljeno spozna model PCM®, sebe in sodelavce. Komuniciranje s šestimi tipi osebnosti utrjuje na resničnih poslovnih situacijah.</span><span data-en>Over several sessions, the team explores the PCM® model, themselves and each other in depth, and builds fluency with all six personality types in real business situations.</span></li><li><i></i><b><span data-sl>Prenos v prakso</span><span data-en>Lasting application</span></b><span data-sl>Na ponovnem srečanju ovrednotimo spremembe v sodelovanju in utrdimo pristope, ki ekipi prinašajo največ.</span><span data-en>At a follow-up session, we evaluate what has changed and strengthen the approaches that bring the team the most value.</span></li></ol>
+<a class="btn" href="#kontakt"><span data-sl>Predstavite mi svojo ekipo</span><span data-en>Tell me about your team</span><svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8"/></svg></a></article>
+<article class="prog s"><div class="top"><div><span class="tag"><span data-sl>Za vsakogar</span><span data-en>For everyone</span></span><h3>Grow as You</h3>
+<p><span data-sl>Strokovna interpretacija osebnostnega profila PCM® za vsakogar, ki želi globlje razumeti sebe in ljudi, ki so mu pomembni, ne glede na položaj ali poklic. Vzamete si čas zase in odidete z vpogledom, ki ga lahko uporabite že v naslednjem pogovoru.</span><span data-en>An expert interpretation of your PCM® profile, for anyone who wants a deeper understanding of themselves and the people who matter to them, whatever their role or job title. Take some time for yourself and leave with insight you can use in your very next conversation.</span></p></div><svg class="ic" viewBox="-160 -160 330 330" aria-hidden="true"><g transform=""><path d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z" fill="#fff" transform="scale(-1 1)"/><g fill="none" stroke="#0a0a0a" stroke-width="9" stroke-linecap="round"><path d="M-78 -48q19.5-26 39 0t39 0t39 0t39 0"/><path d="M-78 0q19.5-26 39 0t39 0t39 0t39 0"/><path d="M-78 48q19.5-26 39 0t39 0t39 0t39 0"/></g></g></svg></div>
+<ol><li><i></i><b><span data-sl>Osebnostni vprašalnik</span><span data-en>Personality questionnaire</span></b><span data-sl>Vaši odgovori so podlaga za osebnostni profil PCM®, izdelan samo za vas.</span><span data-en>Your answers form the basis of a PCM® profile that is yours alone.</span></li><li><i></i><b><span data-sl>Poglobljen pogovor</span><span data-en>In-depth conversation</span></b><span data-sl>Profil poveževa z vašimi močnimi stranmi, načinom komuniciranja in odzivi pod stresom. Pridite z vprašanji, dvomi ali samo z radovednostjo.</span><span data-en>We connect your profile to your strengths, the way you communicate and how you respond under stress. Bring questions, doubts or plain curiosity.</span></li></ol>
+<a class="btn" href="#kontakt"><span data-sl>Naročite svoj profil</span><span data-en>Request your profile</span><svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8"/></svg></a></article>
+</div></section>
+
+<style>
+#katja .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,120px);align-items:end}
+.foto{aspect-ratio:4/5;border-radius:clamp(28px,3.4vw,52px);background:var(--green);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:28px;font-size:14px;font-weight:500}
+.foto svg{position:absolute;inset:10% -30% auto auto;width:120%;fill:none;stroke:#0a0a0a38;stroke-width:1}
+#katja h2{font-size:clamp(38px,4.8vw,70px)}#katja p{margin-top:24px}#katja .lead{font-size:clamp(19px,1.7vw,24px);line-height:1.5;margin-top:36px}
+.num{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:16px clamp(32px,4.5vw,80px);margin-top:24px}
+.num b{font-weight:500;font-size:clamp(44px,5.6vw,80px);letter-spacing:-.05em;line-height:1.1;display:block}
+@media(max-width:860px){#katja .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="katja" class="pad"><div class="in">
+<div class="foto"><svg viewBox="-160 -160 330 330" aria-hidden="true"><path d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z"/><path d="M0-100a100 100 0 1 1-47 189L-100 107l18-49A100 100 0 0 1 0-100z"/></svg><span data-sl>Osnutek: tu bo Katjina pokončna fotografija</span><span data-en>Draft: Katja’s portrait photo goes here</span></div>
+<div><h2>Katja Cimermančič</h2>
+<p class="lead"><span data-sl>Trenerka PCM®, strokovnjakinja za javno nastopanje in voditeljica dogodkov. Zahtevne teme spreminjam v jasne zgodbe.</span><span data-en>PCM® trainer, public speaking expert and event host. I turn complex topics into clear stories.</span></p>
+<p><span data-sl>Kot novinarka sem spraševala, kot moderatorka poslušam, kaj se dogaja med ljudmi na odru. S PCM® to izkušnjo povezujem z modelom, ki se ga lahko naučite tudi vi.</span><span data-en>Journalism taught me to ask. Moderating taught me to listen to what’s going on between the people on stage. PCM® ties that experience to a model you can learn too.</span></p><p><span data-sl>Pri delu me vodijo odgovornost, spoštovanje, strokovnost in kreativnost. Zato PCM® uporabljam za razumevanje ljudi, ne za razvrščanje v predale.</span><span data-en>My work is guided by responsibility, respect, professionalism and creativity, which is why I use PCM® to understand people, never to box them in.</span></p>
+<p><a href="https://www.katjacimermancic.si">katjacimermancic.si</a></p></div>
+<div class="num"><div><b>15+</b><span data-sl>let v medijih in komunikaciji</span><span data-en>years in media and communications</span></div><div><b>150+</b><span data-sl>vodenih dogodkov in okroglih miz</span><span data-en>events and panels hosted</span></div><div><b>50+</b><span data-sl>delavnic in izobraževanj o komunikaciji</span><span data-en>workshops and trainings delivered</span></div></div>
+</div></section>
+
+<style>
+#vpr{padding-top:0}#vpr .in{max-width:980px}#vpr h2{font-size:clamp(34px,4.4vw,60px);margin-bottom:40px;text-align:center}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;font-weight:500;font-size:clamp(18px,1.8vw,24px);letter-spacing:-.02em;line-height:1.3}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:32px;font-weight:400;line-height:1}details[open] summary::after{content:"–"}details p{padding-bottom:30px}
+</style>
+<section id="vpr" class="pad"><div class="in"><h2><span data-sl>Pred prvim pogovorom</span><span data-en>Before we talk</span></h2>
+<details><summary><span data-sl>Ali bo profil razkril nekaj, česar nočem deliti?</span><span data-en>Will my profile reveal things I’d rather keep private?</span></summary><p><span data-sl>Profil je vaš. Pred ekipo poveste toliko, kolikor želite, vaje pa lahko opravite tudi, če rezultata ne razkrijete.</span><span data-en>Your profile belongs to you. In a team programme, you share as much or as little as you like, and you can take part in every exercise without disclosing your results.</span></p></details>
+<details><summary><span data-sl>Je PCM® manipulacija?</span><span data-en>Isn’t this just manipulation?</span></summary><p><span data-sl>Lahko bi bil, če bi z njim skrivali svoj namen. Učimo se povedati isto stvar tako, da jo drugi lažje sliši, odločitev pa ostane njegova.</span><span data-en>It could be, if you used it to hide what you’re after. What we practise is saying the same thing in a way the other person can take in. What they do with it is up to them.</span></p></details>
+<details><summary><span data-sl>Kje in v katerem jeziku delamo?</span><span data-en>Where do we meet, and in which language?</span></summary><p><span data-sl>Najraje v živo, ker se o komunikaciji največ naučimo v istem prostoru. V slovenščini ali angleščini.</span><span data-en>In person whenever possible, because communication is best learned in the same room. I work in English and Slovenian.</span></p></details>
+<details><summary><span data-sl>Ali PCM® deluje tudi doma?</span><span data-en>Does PCM® work at home, too?</span></summary><p><span data-sl>Seveda. Vseh šest tipov sedi tudi pri nedeljskem kosilu, le da tam nihče ne piše zapisnika.</span><span data-en>Of course. All six types turn up for Sunday lunch as well; it’s just that nobody takes minutes.</span></p></details>
+<details><summary><span data-sl>Kako je določena cena?</span><span data-en>What does it cost?</span></summary><p><span data-sl>Odvisna je od števila udeležencev, obsega in profilov. Po prvem pogovoru dobite predlog z vsebino, izvedbo in ceno.</span><span data-en>That depends on group size, scope and the number of profiles. After our first conversation, you’ll receive a proposal covering content, format and price.</span></p></details>
+</div></section>
+
+<style>
+#izvor{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+#izvor .orb{position:absolute;right:-12%;top:-10%;width:min(78vw,980px);fill:none;stroke:#ffffff30}
+.orb .sp{transform-origin:0 0;animation:turn 90s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}
+#izvor .in{position:relative}#izvor h2{max-width:11ch}#izvor .story{margin-top:40px;font-size:clamp(17px,1.5vw,21px);max-width:50ch}#izvor .story+.story{margin-top:22px}
+.facts{display:flex;flex-wrap:wrap;gap:32px clamp(40px,7vw,120px);margin-top:clamp(64px,8vw,120px)}
+.facts b{display:block;font-weight:500;font-size:clamp(44px,6.4vw,96px);letter-spacing:-.05em;line-height:1.05;color:var(--green)}
+#izvor .btn{margin-top:clamp(40px,5vw,64px)}#izvor .btn:hover{background:#fff;color:var(--ink)}#izvor :focus-visible{outline-color:#fff}
+</style>
+<section id="izvor" class="pad">
+<svg class="orb" viewBox="-500 -500 1000 1000" aria-hidden="true"><circle r="180"/><circle r="310"/><circle r="450"/><g class="sp"><g transform="translate(310 0) scale(.16)"><path d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z" fill="#01bd71" stroke="none"/></g><g transform="translate(-390 -225) scale(.09)"><path d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z" fill="#fff" stroke="none"/></g><g transform="translate(-40 176) scale(.07)"><path d="M0-150a150 150 0 1 1-70 283L-150 160l27-74A150 150 0 0 1 0-150z" fill="#fff" stroke="none"/></g></g></svg>
+<div class="in"><h2><span data-sl>Začelo se je pri izboru astronavtov</span><span data-en>It began with choosing astronauts</span></h2>
+<p class="story"><span data-sl>Konec sedemdesetih let je NASA iskala ljudi, ki bodo tudi pod največjim pritiskom dobro sodelovali. K razgovorom s kandidati je povabila kliničnega psihologa dr. Taibija Kahlerja. Ta je iz načina govora, izrazov in drže hitro razbral vzorce, ki so se sicer pokazali šele v dolgih razgovorih.</span><span data-en>In the late 1970s, NASA was looking for people who could work well together under the greatest pressure. It invited clinical psychologist Dr Taibi Kahler into its candidate interviews. From speech, expression and posture, he quickly read patterns that otherwise surfaced only in lengthy interviews.</span></p>
+<p class="story"><span data-sl>Iz teh spoznanj je nastal Process Communication Model®. Opisuje šest tipov osebnosti, ki jih imamo v sebi vsi, vsak v svoji kombinaciji. Pokaže, kako zaznavamo svet, kaj nas motivira in kako se odzovemo pod stresom.</span><span data-en>Those insights grew into the Process Communication Model®. It describes six personality types that all of us carry, each in our own combination. It shows how we perceive the world, what motivates us and how we respond under stress.</span></p>
+<p class="story"><span data-sl>Njegova posebnost je, da se ne ustavi pri opisu osebnosti. Nauči vas prepoznati prve znake napetosti in izbrati besede, ton in pristop, s katerimi pogovor spet steče.</span><span data-en>What sets it apart is that it goes beyond describing personality. It teaches you to recognise the first signs of tension and choose the words, tone and approach that get the conversation flowing again.</span></p>
+<div class="facts"><div><b>1982</b><span data-sl>leto nastanka modela</span><span data-en>the year the model was created</span></div><div><b><span data-sl>54</span><span data-en>54</span></b><span data-sl>držav, v katerih se izvaja PCM®</span><span data-en>countries where PCM® is taught</span></div><div><b><span data-sl>1,5 mio+</span><span data-en>1.5m+</span></b><span data-sl>ljudi, ki so spoznali model</span><span data-en>people who have experienced the model</span></div></div>
+<a class="btn" href="https://processcommunication.si/nasa-komunikacijski-model/"><span data-sl>Več o modelu</span><span data-en>More about the model</span><svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8"/></svg></a>
+</div></section>
+
+<style>
+#kontakt{background:var(--green);padding:clamp(88px,11vw,176px) var(--g) 32px}
+#kontakt h2{font-size:clamp(42px,8.2vw,124px);line-height:1}#kontakt .t{margin:40px 0;font-size:clamp(17px,1.5vw,21px);font-weight:500}
+#kontakt .btn{background:var(--ink);color:#fff;font-size:clamp(15px,1.6vw,20px);min-height:68px;padding:14px 32px}#kontakt .btn:hover{background:#fff;color:var(--ink)}
+.go{display:flex;flex-wrap:wrap;gap:20px 36px;align-items:center}.go>a:last-child{font-weight:600;font-size:19px;padding:12px 0}
+footer{margin-top:clamp(80px,10vw,160px);border-top:1px solid #0a0a0a59;padding-top:24px;font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px}footer p{max-width:none}
+</style>
+<section id="kontakt"><div class="in">
+<h2><span data-sl>Kateri pogovor bi radi izpeljali bolje?</span><span data-en>Which conversation do you wish had gone better?</span></h2>
+<p class="t"><span data-sl>Vzemite si trenutek in pomislite na pogovor, ki vam ne da miru. Nato pišite ali pokličite in ga opišite v nekaj stavkih. Vesela bom vašega sporočila, po uvodnem pogovoru pa prejmete konkreten predlog.</span><span data-en>Take a moment and think of the conversation that won’t leave you alone. Then write or call, and tell me about it in a few lines. I’d love to hear from you, and after an initial conversation you’ll receive a concrete proposal.</span></p>
+<div class="go"><a class="btn" href="mailto:katja@katjacimermancic.si">katja@katjacimermancic.si<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8"/></svg></a><a href="tel:+38640625057">+386 40 625 057</a></div>
+<footer><p><span data-sl>Process Communication Model® je registrirana znamka družbe Kahler Communications, Inc.</span><span data-en>Process Communication Model® is a registered trademark of Kahler Communications, Inc.</span></p><p>© 2026 Katja Cimermančič</p></footer>
+</div></section>
+</main>
+
+<script>
+{
+const root=document.documentElement,$=i=>document.getElementById(i),ms=[...document.querySelectorAll('.m')],ps=[...document.querySelectorAll('#pick button')];
+ps.forEach((x,i)=>x.addEventListener('click',()=>{ps.forEach((y,j)=>y.setAttribute('aria-pressed',j===i));ms.forEach((y,j)=>y.classList.toggle('on',j===i))}));
+for(const s of $('big').children){const w=s.textContent.split(' ');s.textContent='';w.forEach((t,i)=>{const e=document.createElement('i');e.textContent=t;s.append(e,i<w.length-1?' ':'')})}
+const sts=[...document.querySelectorAll('.st')];
+const draw=()=>{
+ const v=innerHeight,r=$('big').getBoundingClientRect(),p=(v*.85-r.top)/(v*.35+r.height);
+ for(const s of $('big').children){const n=s.children.length;[...s.children].forEach((e,i)=>e.classList.toggle('lit',i/n<p))}
+ const mid=innerWidth>860?v*.42:v*.72;let k=0;sts.forEach((e,i)=>{if(e.getBoundingClientRect().top<mid)k=i});$('viz').dataset.s=k;
+};
+let q=0;addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(()=>{q=0;draw()})},{passive:true});addEventListener('resize',draw);
+const set=l=>{root.lang=l;for(const k of['sl','en'])$('b-'+k).setAttribute('aria-pressed',k===l);try{localStorage.setItem('lang',l)}catch{}draw()};
+for(const k of['sl','en'])$('b-'+k).addEventListener('click',()=>set(k));
+let l='sl';try{l=localStorage.getItem('lang')||l}catch{}
+set(l==='en'?'en':'sl');
+}
+</script>
+</body>
+</html>
